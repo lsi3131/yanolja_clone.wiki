@@ -6,8 +6,12 @@
 [국내 테크 기업(네카라쿠배토당야) 백엔드 채용공고](BackendJobPosting)에서 요구하는 기술 스택으로 개발을 진행합니다. 기술 스택은 추후에 계속 확장될 수 있습니다.
 
 ### 사용 기술 스택
-* Spring Framework, JPA
+**백엔드**
+* Java,Spring Framework, JPA
 * MySQL
+**프론트엔드**
+* React
+**기타**
 * Docker
 * AWS
 
