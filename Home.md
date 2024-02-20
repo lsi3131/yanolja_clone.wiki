@@ -9,8 +9,10 @@
 **백엔드**
 * Java,Spring Framework, JPA
 * MySQL
+
 **프론트엔드**
 * React
+
 **기타**
 * Docker
 * AWS
