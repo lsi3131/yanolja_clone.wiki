@@ -1,6 +1,7 @@
 # 국내 테크 기업 백엔드 개발자 채용 공고 링크
 
 국내 테크 기업(일명 네카라쿠배토당야) 백엔드 개발자의 채용공고 및 필요한 기술 스택을 정리한 페이지입니다. 클론코딩 프로젝트를 진행할 때 해당 기업들이 필요로 하는 기술을 우선적으로 적용하도록 합니다. 채용 공고 추가, 삭제, 업데이트 시 문서를 갱신하도록 합니다.
+Python, Django 채용 공고도 업데이트 했습니다.
 
 **당근마켓**
 * [Software Engineer, Backend - 당근페이 플랫폼](https://about.daangn.com/jobs/5090344003/)
@@ -54,6 +55,9 @@
   * GoCD, ArgoCD, Consul, Vault, Git, Docker, Spinnaker, Jenkins, Ceph, Harbor
   * Kafka, ELK, Prometheus + Thanos, InfluxData, Grafana
 
-
+* [Python Developer](https://toss.im/career/job-detail?job_id=4328355003)
+  * Python, Django MTV, Django REST Framework
+  * Redis, Memcached, Celery, Kafka
+  * Docker, Kubernetes, Ceph, GoCD
 
 
